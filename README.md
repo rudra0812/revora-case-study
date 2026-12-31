@@ -8,13 +8,7 @@ A café can have a strong average rating while customers repeatedly complain abo
 
 The example below uses **fictional counts** to show how to interpret a theme. These numbers illustrate the workflow and do not measure a customer outcome.
 
-```mermaid
-xychart-beta
-    title "Illustrative mentions per 20 reviews"
-    x-axis ["Pickup wait", "Booking", "Order accuracy"]
-    y-axis "Reviews" 0 --> 10
-    bar [8, 3, 2]
-```
+![Pickup waits appear in 8 of 20 fictional reviews, booking in 3 and order accuracy in 2.](docs/overview.svg)
 
 | Question | What the operator checks |
 | --- | --- |
